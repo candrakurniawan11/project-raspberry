@@ -1,0 +1,61 @@
+body {
+    background: #eef3f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background: #0d1b2a;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.stop-btn {
+    background: #e63946;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.stop-btn:hover {
+    background: #c82333;
+}
+
+.bpm-card {
+    text-align: center;
+}
+
+.bpm {
+    font-size: 60px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.bpm-status {
+    font-size: 16px;
+    color: gray;
+}
+
+.status.active {
+    color: lightgreen;
+}
